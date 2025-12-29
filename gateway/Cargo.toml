@@ -10,7 +10,7 @@ tensorzero-core = { path = "../tensorzero-core" }
 tensorzero-optimizers = { path = "../tensorzero-optimizers" }
 router-core = { path = "../tensorzero-deploy/router/router-core" }
 axum = { workspace = true }
-tracing = { version = "0.1.40", features = ["log", "release_max_level_debug"] }
+tracing = { version = "0.1.44", features = ["log", "release_max_level_debug"] }
 tokio = { workspace = true }
 mimalloc = "0.1.48"
 clap = { workspace = true }
@@ -32,7 +32,7 @@ default = []
 
 [dev-dependencies]
 reqwest.workspace = true
-tempfile = "3.21.0"
+tempfile = "3.24.0"
 tensorzero = { path = "../clients/rust", features = ["e2e_tests"] }
 serde_json = { workspace = true }
 reqwest-eventsource = { workspace = true }
