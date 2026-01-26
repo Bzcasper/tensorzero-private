@@ -21,7 +21,7 @@ async-trait = { workspace = true }
 serde = { workspace = true }
 serde_json = { workspace = true }
 tokio = { workspace = true }
-tokio-util = "0.7.12"
+tokio-util = "0.7.18"
 
 # HTTP and web framework (needed for handlers)
 axum = { workspace = true }
@@ -53,10 +53,10 @@ tensorzero-core = { path = "../tensorzero-core", features = ["e2e_tests"] }
 tensorzero = { path = "../clients/rust", features = ["e2e_tests"] }
 evaluations = { path = "../evaluations" }
 paste = "1.0.15"
-tempfile = "3.21.0"
+tempfile = "3.24.0"
 base64 = "0.22.1"
 tokio-stream = { workspace = true }
-tracing-subscriber = { version = "0.3.20", features = ["env-filter"] }
+tracing-subscriber = { version = "0.3.22", features = ["env-filter"] }
 
 [[test]]
 name = "optimization-live"
