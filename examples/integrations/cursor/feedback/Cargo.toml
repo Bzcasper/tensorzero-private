@@ -15,12 +15,12 @@ clap = { workspace = true }
 anyhow = { workspace = true }
 tracing = { workspace = true }
 tracing-subscriber = { workspace = true }
-tree-sitter = "0.25.9"
+tree-sitter = "0.26.5"
 tree-sitter-rust = "0.24.0"
 tree-sitter-typescript = "0.23.2"
 tree-sitter-python = "0.25.0"
 tree-sitter-toml-ng = "0.7.0"
-tree-sitter-md = "0.5.1"
+tree-sitter-md = "0.5.2"
 tensorzero = { path = "../../../../clients/rust" }
 tensorzero-core = { path = "../../../../tensorzero-core" }
 chrono.workspace = true
